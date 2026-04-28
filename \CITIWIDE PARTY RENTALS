@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Citiwide Party Rentals | Los Angeles Party Rentals</title>
+  <meta name="description" content="Citiwide Party Rentals provides tables, chairs, tents, luxury picnic setups, kids party rentals, and event packages across Los Angeles." />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; color: #171717; background: #fffaf2; line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+    .container { width: min(1120px, 92%); margin: auto; }
+    header { background: #111827; color: white; padding: 18px 0; position: sticky; top: 0; z-index: 10; }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: .5px; }
+    .logo-mark { width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #f5c542, #ffffff); color: #111827; display: grid; place-items: center; font-weight: 900; }
+    .nav-links { display: flex; gap: 20px; font-size: 14px; }
+    .btn { display: inline-block; background: #f5c542; color: #111827; padding: 13px 22px; border-radius: 999px; font-weight: 800; border: none; cursor: pointer; }
+    .btn.dark { background: #111827; color: white; }
+    .hero { padding: 90px 0; background: radial-gradient(circle at top right, #ffe8a3, transparent 35%), linear-gradient(135deg, #fff8e8, #fff); }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; }
+    .eyebrow { color: #b7791f; font-weight: 800; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 1.4px; font-size: 13px; }
+    h1 { font-size: clamp(40px, 6vw, 70px); line-height: 1.02; margin-bottom: 20px; }
+    .hero p { font-size: 20px; margin-bottom: 28px; color: #3f3f46; }
+    .hero-card { background: #111827; color: white; border-radius: 28px; padding: 32px; box-shadow: 0 25px 70px rgba(0,0,0,.18); }
+    .hero-card h3 { font-size: 28px; margin-bottom: 16px; }
+    .hero-card ul { padding-left: 20px; margin-bottom: 24px; }
+    section { padding: 70px 0; }
+    .section-title { font-size: 38px; margin-bottom: 12px; }
+    .section-subtitle { color: #52525b; max-width: 720px; margin-bottom: 34px; }
+    .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .card { background: white; border-radius: 22px; padding: 24px; box-shadow: 0 12px 35px rgba(0,0,0,.07); border: 1px solid #f1e7d0; }
+    .card h3 { margin-bottom: 10px; font-size: 21px; }
+    .price { font-size: 28px; font-weight: 900; color: #b7791f; margin: 12px 0; }
+    .features { list-style: none; margin-top: 14px; }
+    .features li { padding: 7px 0; border-bottom: 1px solid #f4ead7; }
+    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; }
+    .highlight { background: #111827; color: white; border-radius: 28px; padding: 36px; }
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .step-number { width: 42px; height: 42px; background: #f5c542; color: #111827; border-radius: 50%; display: grid; place-items: center; font-weight: 900; margin-bottom: 14px; }
+    form { display: grid; gap: 14px; }
+    input, textarea, select { width: 100%; padding: 14px 16px; border: 1px solid #ddd6c3; border-radius: 14px; font: inherit; }
+    textarea { min-height: 120px; }
+    footer { background: #111827; color: white; padding: 36px 0; }
+    .footer-grid { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    .ads { background: white; border-radius: 24px; padding: 28px; margin-top: 20px; border: 1px solid #f1e7d0; }
+    .ads h3 { margin-bottom: 10px; }
+    .ads pre { white-space: pre-wrap; background: #fff8e8; padding: 18px; border-radius: 16px; overflow-x: auto; margin-top: 10px; }
+    @media (max-width: 900px) {
+      .hero-grid, .split { grid-template-columns: 1fr; }
+      .cards, .steps { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      section { padding: 50px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo-mark">CPR</div>
+        <div>
+          <div>Citiwide Party Rentals</div>
+          <small>Los Angeles Event Rentals</small>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="#packages">Packages</a>
+        <a href="#how">How It Works</a>
+        <a href="#book">Book Now</a>
+      </nav>
+      <a class="btn" href="tel:+13230000000">Call Now</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Tables • Chairs • Tents • Luxury Setups</div>
+        <h1>Party rentals delivered, styled, and set up across Los Angeles.</h1>
+        <p>Citiwide Party Rentals helps you create clean, beautiful events without the stress. Backyard parties, kids events, luxury picnics, proposals, and corporate setups.</p>
+        <a class="btn" href="#book">Get a Free Quote</a>
+        <a class="btn dark" href="sms:+13230000000" style="margin-left:10px;">Text Us</a>
+      </div>
+      <div class="hero-card">
+        <h3>Launch Special</h3>
+        <p>Book your first event and receive a free decor upgrade or $100 off qualifying packages.</p>
+        <ul>
+          <li>Fast LA delivery</li>
+          <li>Setup and pickup available</li>
+          <li>Clean, photo-ready equipment</li>
+          <li>Weekend bookings available</li>
+        </ul>
+        <a class="btn" href="#book">Reserve My Date</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="packages">
+    <div class="container">
+      <h2 class="section-title">Popular Packages</h2>
+      <p class="section-subtitle">Start with high-value packages instead of renting one item at a time. Customize any package for your guest count, location, and theme.</p>
+      <div class="cards">
+        <div class="card">
+          <h3>Backyard Party Package</h3>
+          <p>Perfect for birthdays, family gatherings, and home events.</p>
+          <div class="price">From $650</div>
+          <ul class="features">
+            <li>Tables and chairs</li>
+            <li>Canopy/tent options</li>
+            <li>Delivery and setup</li>
+            <li>Pickup included</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Luxury Picnic Setup</h3>
+          <p>Great for proposals, anniversaries, birthdays, and content shoots.</p>
+          <div class="price">From $350</div>
+          <ul class="features">
+            <li>Low table setup</li>
+            <li>Pillows, rugs, decor</li>
+            <li>Romantic themes</li>
+            <li>Add flowers or candles</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Kids Party Setup</h3>
+          <p>Fun, clean, and themed setups for children’s parties.</p>
+          <div class="price">From $500</div>
+          <ul class="features">
+            <li>Soft play options</li>
+            <li>Backdrop options</li>
+            <li>Balloon add-ons</li>
+            <li>Theme styling</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Corporate Event Package</h3>
+          <p>Clean event rentals for offices, brand activations, and community events.</p>
+          <div class="price">From $1,000</div>
+          <ul class="features">
+            <li>Tables, chairs, linens</li>
+            <li>Professional setup</li>
+            <li>Flexible scheduling</li>
+            <li>Invoice available</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container split">
+      <div>
+        <h2 class="section-title">Why book with Citiwide?</h2>
+        <p class="section-subtitle">Most party rental companies compete on cheap pricing. Citiwide competes on reliability, clean presentation, and simple package pricing.</p>
+        <ul class="features">
+          <li>Professional delivery and setup</li>
+          <li>Clean, organized rentals</li>
+          <li>Fast response times</li>
+          <li>Packages built for LA events</li>
+          <li>Upscale look without luxury event planner pricing</li>
+        </ul>
+      </div>
+      <div class="highlight">
+        <h2>Need rentals this weekend?</h2>
+        <p>Send your date, city, guest count, and package type. We’ll respond with availability and a quote.</p>
+        <br />
+        <a class="btn" href="sms:+13230000000">Text for Availability</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="container">
+      <h2 class="section-title">How It Works</h2>
+      <div class="steps">
+        <div class="card">
+          <div class="step-number">1</div>
+          <h3>Request a Quote</h3>
+          <p>Tell us your date, location, guest count, and event style.</p>
+        </div>
+        <div class="card">
+          <div class="step-number">2</div>
+          <h3>Confirm Your Package</h3>
+          <p>We customize the rental package and confirm your delivery window.</p>
+        </div>
+        <div class="card">
+          <div class="step-number">3</div>
+          <h3>We Deliver & Set Up</h3>
+          <p>Our team brings the rentals, sets up, and picks up after your event.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="book">
+    <div class="container split">
+      <div>
+        <h2 class="section-title">Get a Free Quote</h2>
+        <p class="section-subtitle">Replace the phone number and email in this website with your real business contact information before publishing.</p>
+        <form action="mailto:bookings@citiwidepartyrentals.com" method="post" enctype="text/plain">
+          <input type="text" name="name" placeholder="Your name" required />
+          <input type="tel" name="phone" placeholder="Phone number" required />
+          <input type="text" name="event-date" placeholder="Event date" />
+          <input type="text" name="city" placeholder="Event city / area" />
+          <select name="package">
+            <option>Backyard Party Package</option>
+            <option>Luxury Picnic Setup</option>
+            <option>Kids Party Setup</option>
+            <option>Corporate Event Package</option>
+            <option>Custom Package</option>
+          </select>
+          <textarea name="details" placeholder="Tell us guest count, delivery address, theme, and what you need."></textarea>
+          <button class="btn" type="submit">Send Quote Request</button>
+        </form>
+      </div>
+      <div class="card">
+        <h3>Contact</h3>
+        <p><strong>Phone:</strong> (323) 000-0000</p>
+        <p><strong>Email:</strong> bookings@citiwidepartyrentals.com</p>
+        <p><strong>Service Area:</strong> Los Angeles, Burbank, Glendale, Pasadena, Long Beach, Inglewood, Santa Monica, Malibu, and surrounding areas.</p>
+        <br />
+        <p><strong>Instagram:</strong> @CitiwidePartyRentals</p>
+        <p><strong>TikTok:</strong> @CitiwidePartyRentals</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2 class="section-title">Copy & Paste Marketing Ads</h2>
+
+      <div class="ads">
+        <h3>Facebook Marketplace Ad</h3>
+        <pre>PARTY RENTALS LOS ANGELES – TABLES, CHAIRS, TENTS & SETUP INCLUDED
+
+Citiwide Party Rentals is now booking events across Los Angeles and surrounding areas.
+
+We offer:
+• Tables and chairs
+• Tents and canopies
+• Backyard party packages
+• Luxury picnic setups
+• Kids party setups
+• Corporate event rentals
+• Delivery, setup, and pickup available
+
+Launch Special: $100 off qualifying first-time bookings.
+
+Text us your event date, city, guest count, and what you need for a fast quote.</pre>
+      </div>
+
+      <div class="ads">
+        <h3>Instagram Caption</h3>
+        <pre>Los Angeles, your next event just got easier. ✨
+
+Citiwide Party Rentals provides clean, stylish party rentals delivered and set up for birthdays, backyard parties, proposals, luxury picnics, kids events, and corporate gatherings.
+
+Tables • Chairs • Tents • Decor • Luxury Setups
+
+Now booking LA and surrounding areas.
+DM “PARTY” for a free quote.</pre>
+      </div>
+
+      <div class="ads">
+        <h3>Google Search Ad Style Copy</h3>
+        <pre>Headline 1: Party Rentals Los Angeles
+Headline 2: Tables, Chairs, Tents & Setup
+Headline 3: Get a Fast Free Quote
+
+Description: Book Citiwide Party Rentals for clean, reliable event rentals in Los Angeles. Backyard parties, luxury picnics, kids events, and corporate packages available.</pre>
+      </div>
+
+      <div class="ads">
+        <h3>Text Message Reply to Leads</h3>
+        <pre>Hi, thank you for contacting Citiwide Party Rentals. We’d be happy to help with your event. Please send your event date, city, guest count, rental items needed, and setup address if available. We’ll check availability and send you a quote.</pre>
+      </div>
+
+      <div class="ads">
+        <h3>Launch Offer Post</h3>
+        <pre>NOW BOOKING: Citiwide Party Rentals 🎉
+
+We’re offering a launch special for our first 10 bookings:
+$100 off qualifying party rental packages or a free decor upgrade.
+
+Perfect for birthdays, backyard parties, luxury picnics, kids events, and corporate setups.
+
+Los Angeles and surrounding areas.
+Message us today to reserve your date.</pre>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <strong>Citiwide Party Rentals</strong>
+        <p>Los Angeles Party Rentals</p>
+      </div>
+      <div>
+        <p>© 2026 Citiwide Party Rentals. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
